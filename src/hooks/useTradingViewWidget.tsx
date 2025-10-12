@@ -15,7 +15,7 @@ const useTradingViewWidget = (
     script.src = scriptUrl;
     script.type = "text/javascript";
     script.async = true;
-    script.innerHTML = JSON.stringify(config);
+    script.textContent = JSON.stringify(config);
     containerRef.current.appendChild(script);
     containerRef.current.dataset.loaded = "true";
     return () => {
@@ -24,7 +24,7 @@ const useTradingViewWidget = (
         delete containerRef.current.dataset.loaded;
       }
     };
-  }, [scriptUrl, height]);
+  }, [scriptUrl, config, height]);
   return containerRef;
 };
 

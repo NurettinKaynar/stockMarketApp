@@ -23,7 +23,7 @@ const NavItems = () => {
               "hover:text-yellow-500 transition-colors",
               isActive(x.href) ? "text-gray-100" : ""
             )}>
-            {x.title}
+            {x.label}
           </Link>
         </li>
       ))}
